@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: square_app
+square:
+  file-path: "squares.txt"
